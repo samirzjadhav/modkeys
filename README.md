@@ -12,7 +12,5 @@ Make a hash for a new key (PowerShell):
 
     $s="JOHN-2201"; -join ([System.Security.Cryptography.SHA256]::Create().ComputeHash([Text.Encoding]::UTF8.GetBytes($s)) | %{$_.ToString('x2')})
 
-Current test key: SAMIR-TEST-01
-
 Raw URL the mod reads:
 https://raw.githubusercontent.com/samirzjadhav/modkeys/main/keys.txt
